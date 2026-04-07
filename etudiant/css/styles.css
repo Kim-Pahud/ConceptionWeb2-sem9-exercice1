@@ -26,15 +26,26 @@ a[href^="https://"]::after {
   margin-left: 5px;
 }
 /* Exercice 06 */
-.exercice06 li:nth-child()
+.exercice06 li:nth-child(2n){
+  background-color: #bf2a2a;
+}
 /* Exercice 07 */
-
+.exercice07 li:nth-child(2n+1){
+  background-color: #bf2a2a;
+}
 /* Exercice 08 */
-
+.exercice08 li:nth-child(-n+3){
+  background-color: #bf2a2a;
+}
 /* Exercice 09 */
+.exercice09 li:nth-last-child(2){
+  background-color: #bf2a2a;
+}
 
 /* Exercice 10 */
-
+.exercice10 li:nth-child(n+14):nth-child(-n+23){
+  background-color: #bf2a2a;
+}
 /* Exercice 11 */
 
 /* Exercice 12 */
