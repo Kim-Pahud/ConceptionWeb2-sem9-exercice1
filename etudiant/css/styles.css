@@ -51,7 +51,7 @@ a[href^="https://"]::after {
   border: 3px red solid;
 }
 /* Exercice 12 */
-.exercice12 > ul{
+.exercice12 > ul:hover{
   border: 3px red solid;
 }
 /* Exercice 13 */
@@ -61,7 +61,7 @@ a[href^="https://"]::after {
 /* Exercice 14 */
 nav a:hover{
   background-color: #BF2A2A;
-  border: black 3px solid;
+  border-bottom: black 3px solid;
 }
 /* Exercice 15 */
 h2::selection{
